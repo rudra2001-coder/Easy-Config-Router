@@ -1,0 +1,11 @@
+node node_modules/@nestjs/cli/bin/nest.js start --watch
+
+Desktop\Easy Config Router\frontend
+
+Desktop\Easy Config Router\backend
+
+
+180.148.213.62
+API
+API321
+
